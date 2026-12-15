@@ -1,0 +1,14 @@
+# WordPress sensitive & local environment files
+wp-config.php
+local-xdebuginfo.php
+.maintenance
+
+# Cache, logs, and temporary files
+wp-content/cache/
+wp-content/wflogs/
+wp-content/upgrade/
+wp-content/backup*/
+*.log
+*.zip
+*.tar.gz
+*.sql

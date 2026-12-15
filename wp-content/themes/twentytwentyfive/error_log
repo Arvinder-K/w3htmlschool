@@ -1,0 +1,4 @@
+[04-Nov-2026 19:22:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-content/themes/twentytwentyfive/functions.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-content/themes/twentytwentyfive/functions.php on line 24

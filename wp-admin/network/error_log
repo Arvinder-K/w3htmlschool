@@ -1,0 +1,18 @@
+[21-Mar-2024 10:54:43 UTC] WordPress database error Table 'i5395073_wp2.wp_wp_pro_quiz_master' doesn't exist for query 
+				SELECT 
+					m.*,
+					c.category_name 
+				FROM 
+					wp_wp_pro_quiz_master AS m
+					LEFT JOIN wp_wp_pro_quiz_category AS c
+						ON c.category_id = m.category_id
+			 made by require_once('wp-admin/network/admin.php'), require_once('wp-admin/admin.php'), require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WpProQuiz_Helper_GutenbergBlock->initHook, WpProQuiz_Helper_GutenbergBlock->registerBlock, WpProQuiz_Model_QuizMapper->fetchAll
+[21-Mar-2024 10:54:44 UTC] WordPress database error Table 'i5395073_wp2.wp_wp_pro_quiz_master' doesn't exist for query 
+				SELECT 
+					m.*,
+					c.category_name 
+				FROM 
+					wp_wp_pro_quiz_master AS m
+					LEFT JOIN wp_wp_pro_quiz_category AS c
+						ON c.category_id = m.category_id
+			 made by require_once('wp-admin/network/admin.php'), require_once('wp-admin/admin.php'), require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, WpProQuiz_Helper_GutenbergBlock->initHook, WpProQuiz_Helper_GutenbergBlock->registerBlock, WpProQuiz_Model_QuizMapper->fetchAll

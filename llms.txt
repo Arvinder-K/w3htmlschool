@@ -1,0 +1,25 @@
+# W3HTMLSchool — Free Programming & Web Development Tutorials
+
+> W3HTMLSchool provides free, beginner-friendly programming tutorials, practical code examples, and step-by-step learning guides covering HTML, PHP, MySQL, React, Java, Python, C Programming, Spring, Servlets, and Data Science.
+
+## Core Tutorial Tracks
+- [HTML Tutorials](https://w3htmlschool.com/html-tutorials/): Complete beginner-to-advanced HTML tags, forms, tables, and semantic markup guides.
+- [PHP Tutorials](https://w3htmlschool.com/what-is-php/): Server-side PHP syntax, variables, loops, functions, and string handling.
+- [MySQL Tutorials](https://w3htmlschool.com/mysqltutorials/): Relational database design, SELECT queries, JOINs, indexing, and SQL clauses.
+- [Java Tutorials](https://w3htmlschool.com/what-is-java-a-simple-guide-for-beginners/): Core Java, JDK/JRE/JVM architecture, variables, data types, and control flow.
+- [Python Tutorials](https://w3htmlschool.com/python-introduction-complete-beginners-guide/): Python setup, variables, data structures, functions, OOP, and file handling.
+- [React Tutorials](https://w3htmlschool.com/react-tutorial/): Components, JSX, props, state, hooks, routing, and performance optimization.
+- [C Programming](https://w3htmlschool.com/c-language/): C fundamentals, data types, storage classes, operators, and control statements.
+- [Spring Framework](https://w3htmlschool.com/spring-framework-tutorial/): Spring Core, Dependency Injection, Bean lifecycle, AOP, and Spring MVC.
+- [Java Servlets](https://w3htmlschool.com/what-is-a-servlet/): Servlet lifecycle, HTTP request/response handling, and web.xml configuration.
+- [Data Science](https://w3htmlschool.com/data-science-for-beginners-meaning-process-tools-real-world-examples/): Data science workflow, tools, and real-world applications.
+
+## Featured Guides
+- [Web Development Roadmap 2026](https://w3htmlschool.com/blog/web-development-roadmap-2026-step-by-step-guide-for-beginners/)
+- [HTML Tags List: Complete Guide](https://w3htmlschool.com/blog/html-tags-list-complete-guide-with-examples-beginner-to-advanced/)
+- [List of Semantic HTML Tags](https://w3htmlschool.com/blog/list-of-semantic-html-tags-complete-guide-with-all-tags/)
+
+## Sitemap & Info
+- [XML Sitemap Index](https://w3htmlschool.com/sitemap_index.xml)
+- [About W3HTMLSchool](https://w3htmlschool.com/about/)
+- [Contact](https://w3htmlschool.com/contact-w3htmlschool-get-support-helpcontact/)

@@ -1,0 +1,52 @@
+[17-Jun-2023 15:49:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/dtfdq68sipos/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dtfdq68sipos/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
+[10-Jul-2023 21:33:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/dtfdq68sipos/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dtfdq68sipos/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
+[10-Jul-2023 21:33:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/dtfdq68sipos/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dtfdq68sipos/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
+[28-Dec-2023 01:28:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function __() in /home/dtfdq68sipos/public_html/w3htmlschool.com/wp-admin/includes/file.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dtfdq68sipos/public_html/w3htmlschool.com/wp-admin/includes/file.php on line 16
+[05-Feb-2024 20:09:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function __() in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/file.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/file.php on line 16
+[03-Jun-2024 10:56:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
+[05-Jun-2024 20:50:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
+[30-Jun-2024 08:29:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
+[09-Apr-2025 02:24:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
+[29-Sep-2025 10:16:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
+[20-Dec-2025 23:24:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
+[03-Feb-2026 09:51:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
+[11-Feb-2026 00:48:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/qrhbol0klkl8/public_html/w3htmlschool.com/wp-admin/includes/admin.php on line 16
